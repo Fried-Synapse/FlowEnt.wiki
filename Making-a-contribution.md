@@ -13,3 +13,5 @@
 2. Create a pull request(and make sure the tests have been completed successfully)
 3. Wait for approval. Address any changes requested by the code owners.
 4. Done!
+
+### Bad conduct will get you removed from being a code owner and will get you banned from creating new PRs
