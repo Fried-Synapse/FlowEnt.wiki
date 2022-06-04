@@ -1,7 +1,8 @@
 ## 1. Preparations
 1. Fork the repo.
-2. Run the "Acquire activation file" action and follow the steps found [here](https://game.ci/docs/github/activation#converting-into-a-license).
-3. Create a branch. Use a small summary for the name of the branch.
+2. Run the "Acquire activation file" action(should be under https://github.com/[Your-Name]/FlowEnt/actions/workflows/activation.yml) and follow the steps found [here](https://game.ci/docs/github/activation#converting-into-a-license).
+3. After you get the licence data, add it as a secret under the "UNITY_LICENSE" name.
+4. Create a branch. Use a small summary for the name of the branch.
 
 ## 2. Writing the functionality
 1. Write the new features/bug fixes/improvements that you wish.
