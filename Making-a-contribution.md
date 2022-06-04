@@ -1,6 +1,7 @@
 ## 1. Preparations
 1. Fork the repo.
-2. Create a branch. Use a small summary for the name of the branch.
+2. Run the "Acquire activation file" action.
+3. Create a branch. Use a small summary for the name of the branch.
 
 ## 2. Writing the functionality
 1. Write the new features/bug fixes/improvements that you wish.
